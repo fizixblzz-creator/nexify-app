@@ -2,6 +2,9 @@ name: Build Nexify APK
 on:
   push:
     branches: [main]
+    paths:
+      - 'nexify-android.zip.b64'
+      - '.github/workflows/build-apk.yml'
   workflow_dispatch:
 jobs:
   build:
